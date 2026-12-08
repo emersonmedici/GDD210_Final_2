@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47689ee5150097542b62798d0e833c69, type: 3}
+  m_Name: Zombie
+  m_EditorClassIdentifier: Assembly-CSharp::PatronData
+  patronName: C
+  placeholderColor: {r: 0.11154604, g: 1, b: 0, a: 1}
+  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  nights:
+  - greeting:
+    - speaker: Zombie
+      text: "Uhhh, where am I?... \nOhh right"
+    - speaker: Zombie
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Zombie
+      text: PFTT, This taste like sewer, and not even the good kind.
+    exchanges:
+    - lines:
+      - speaker: Zombie
+        text: Thanks, it tastes just how I remember it!
+      replies:
+      - text: You know poison is highly lethal, right?
+        isCorrect: 1
+        reaction:
+        - speaker: Zombie
+          text: Yeahh, when I was little I would get into cabinets and drink all the pretty liquids in the bottles when no one was looking... They said that's how I can eat puffer fish, but I'm don't know how that's related.
+      - text: Well, to each their own I guess?
+        isCorrect: 0
+        reaction:
+        - speaker: Zombie
+          text: My own what..?
+  - greeting:
+    - speaker: Zombie
+      text: Hey, I think I remember the usual.
+    - speaker: Zombie
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Zombie
+      text: PFTT, This taste like sewer, and not even the good kind.
+    exchanges:
+    - lines:
+      - speaker: Zombie
+        text: This tastes right, thanks.
+      replies:
+      - text: Not to be rude, but is your head ok?
+        isCorrect: 1
+        reaction:
+        - speaker: Zombie
+          text: Oh no, I'm fine. I've had memory Issues even before I came here. I used to live near the water but I was really scared of it, but then a guy in a white coat came one day and uhh... I don't really remember it that well, but after that I wasn't scared of anything anymore and had a lot more headaches.
+      - text: Because you're a zombie, do you eat a lot of brains?
+        isCorrect: 0
+        reaction:
+        - speaker: Zombie
+          text: Uhh no, not particularly. They said even if I did, both of the holes in my skull wouldn't fill in soo...
+  - greeting:
+    - speaker: Zombie
+      text: Hey, I think I remember the usual.
+    - speaker: Zombie
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Zombie
+      text: PFTT, This taste like sewer, and not even the good kind.
+    exchanges:
+    - lines:
+      - speaker: Zombie
+        text: This tastes right, thanks.
+      replies:
+      - text: How'd you get here, anyway?
+        isCorrect: 1
+        reaction:
+        - speaker: Zombie
+          text: Ehh, I don't know. We went fishing one day, and I looked in the water, and saw something that didn't look like me in the reflection, and it was all fuzzy after that.
+    - lines: []
+      replies:
+      - text: Do you think you got dragged under the water by that thing you saw?
+        isCorrect: 1
+        reaction:
+        - speaker: Zombie
+          text: That's possible. That thing I saw did have a lot of teeth. I think I saw it after my they told me not to look over the side of the boat... I was kind of curious by what he meant by "scary fish monster." The thing I saw wasn't even that scary; I even tried petting it, but I forgot which hand I used. I'll figure it one day though, even if it kills me.
+      - text: Maybe you ate something toxic on the boat that might have killed you.
+        isCorrect: 0
+        reaction:
+        - speaker: Zombie
+          text: Noo, it couldn't have been that. I eat trash all the time and my parents started locking the good stuff away after I ate the rat poison that one time. Ohh well, I'm not to worried about it... They said I should've been dead years ago anyway.

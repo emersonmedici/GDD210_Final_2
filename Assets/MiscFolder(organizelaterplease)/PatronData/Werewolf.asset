@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47689ee5150097542b62798d0e833c69, type: 3}
+  m_Name: Werewolf
+  m_EditorClassIdentifier: Assembly-CSharp::PatronData
+  patronName: B
+  placeholderColor: {r: 0.47018424, g: 0.25, b: 1, a: 1}
+  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  nights:
+  - greeting:
+    - speaker: Werewolf
+      text: Evenin', sugar.
+    - speaker: Werewolf
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Werewolf
+      text: This ain't what I ordered! I'll be goin'.
+    exchanges:
+    - lines:
+      - speaker: Werewolf
+        text: 'Awoo Awoo!! You sure know your
+
+          booze! Thanks, hon.'
+      replies:
+      - text: That's an interesting drink. So you're into bones? Like a dog?
+        isCorrect: 0
+        reaction:
+        - speaker: Werewolf
+          text: "What did you just call me? How disrespectful! I\u2019m outta here."
+      - text: That's quite an accent. Where are you from?
+        isCorrect: 1
+        reaction:
+        - speaker: Werewolf
+          text: "Aw, bless your heart. I\u2019m just a southern belle a long ways from home. The full moons shined so bright way out in the farmland. Look at me, gettin\u2019 all wistful. I best be off. You take care, love."
+  - greeting:
+    - speaker: Werewolf
+      text: Hey again, hon.
+    - speaker: Werewolf
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Werewolf
+      text: This ain't what I ordered! I'll be goin'.
+    exchanges:
+    - lines:
+      - speaker: Werewolf
+        text: Thanks, hon.
+      replies:
+      - text: ' So did you have a pack of your own, or are you more of a lone wolf?'
+        isCorrect: 0
+        reaction:
+        - speaker: Werewolf
+          text: "Huh? I ain\u2019t ever been lonely. I had plenty folks around me! Lone wolf\u2026 sigh\u2026 I\u2019m sorry. I gotta get goin\u2019. "
+      - text: So are you from the rural south? Farm girl, maybe?
+        isCorrect: 1
+        reaction:
+        - speaker: Werewolf
+          text: "Oh, you seen right through me! I has a big ol\u2019 farm. Lots of space to run wild, clear night sky, tons of farm animals\u2026 Well, at least there was. I was always tendon\u2019 to \u2018em or huntin\u2019 with my pa. Oh, Pa\u2026 But I\u2019m yammerin\u2019 on and on! I gotta head on out, now. Thanks ya, sweetheart.\n"
+  - greeting:
+    - speaker: Werewolf
+      text: Well, hey there, sweetie!
+    - speaker: Werewolf
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Werewolf
+      text: This ain't what I ordered! I'll be goin'.
+    exchanges:
+    - lines:
+      - speaker: Werewolf
+        text: Thanks, hon.
+      replies:
+      - text: How'd you get here, anyway?
+        isCorrect: 1
+        reaction:
+        - speaker: Werewolf
+          text: "Well, shucks, I don\u2019t rightly know. It was a full moon, and I was havin\u2019 my supper, well, second supper\u2026 Them old pigs didn\u2019t know what hit \u2018em! Then I heard a big BANG! \u2026that\u2019s alls i remember. Next thing a knew I was here."
+    - lines: []
+      replies:
+      - text: Maybe your pigs stomped you to death?
+        isCorrect: 0
+        reaction:
+        - speaker: Werewolf
+          text: "As if some dumb pigs could\u2019a killed me! You\u2019ve got me all wrong, sugar. Well, I guess we\u2019ll never really know, huh? \u2018Night, hon. "
+      - text: "Do you think your pa might\u2019ve shot you?"
+        isCorrect: 1
+        reaction:
+        - speaker: Werewolf
+          text: "Oh dear! My pa was a hunter\u2026 I used his guns myself. He noticed them farm animals dissapearin\u2019 and that\u2019s when we got to growin\u2019 a little more\u2026 distant. I s\u2019pose if he caught me feedin\u2019 he would\u2019a dunnit. I can\u2019t believe I never put it together\u2026 Thank you for bringin\u2019 me this closure, sugar. You\u2019re a good kid. "
