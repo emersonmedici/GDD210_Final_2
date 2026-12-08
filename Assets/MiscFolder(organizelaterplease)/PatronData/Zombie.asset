@@ -43,7 +43,7 @@ MonoBehaviour:
     - speaker: Zombie
       text: Hey, I think I remember the usual.
     - speaker: Zombie
-      text: (Order here)
+      text: A tall beer glass of poison sounds good! Throw in some eyeballs too, doctor says I've had too many brains.
     incorrectDrink:
     - speaker: Zombie
       text: PFTT, This taste like sewer, and not even the good kind.
@@ -66,7 +66,7 @@ MonoBehaviour:
     - speaker: Zombie
       text: Hey, I think I remember the usual.
     - speaker: Zombie
-      text: (Order here)
+      text: A tall beer glass of poison sounds good! Throw in some eyeballs too, doctor says I've had too many brains.
     incorrectDrink:
     - speaker: Zombie
       text: PFTT, This taste like sewer, and not even the good kind.

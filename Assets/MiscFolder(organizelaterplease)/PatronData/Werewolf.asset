@@ -45,7 +45,7 @@ MonoBehaviour:
     - speaker: Werewolf
       text: Hey again, hon.
     - speaker: Werewolf
-      text: (Order here)
+      text: Could you be a dear and make me some bones on the rocks? Extra bone broth, please!
     incorrectDrink:
     - speaker: Werewolf
       text: This ain't what I ordered! I'll be goin'.
@@ -68,7 +68,7 @@ MonoBehaviour:
     - speaker: Werewolf
       text: Well, hey there, sweetie!
     - speaker: Werewolf
-      text: (Order here)
+      text: Could you be a dear and make me some bones on the rocks? Extra bone broth, please!
     incorrectDrink:
     - speaker: Werewolf
       text: This ain't what I ordered! I'll be goin'.

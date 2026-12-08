@@ -1,11 +1,13 @@
+
 using UnityEngine;
 
 public class CloseBookOnClick : MonoBehaviour
 {
-    public OpenBookOnClick BookScript;
+    public GameObject OpenBook;
 
     void OnMouseDown()
     {
-        BookScript.CloseBook();
+        OpenBook.SetActive(false);
+        Debug.Log("BOOK CLOSED");
     }
 }

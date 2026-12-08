@@ -1,25 +1,29 @@
+
 using UnityEngine;
 
 public class OpenBookOnClick : MonoBehaviour
 {
     public GameObject OpenBook;
-    public GameObject CloseButton;
 
-    void Start()
+    private SpriteRenderer spriteRenderer;
+
+    void Awake()
     {
-        OpenBook.SetActive(false);
-        CloseButton.SetActive(false);
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
-    void OnMouseDown()
+    void Update()
     {
-        OpenBook.SetActive(true);
-        CloseButton.SetActive(true);
-    }
+        if (Input.GetMouseButtonDown(0))
+        {
+            Vector3 mousePosition =
+                Camera.main.ScreenToWorldPoint(Input.mousePosition);
 
-    public void CloseBook()
-    {
-        OpenBook.SetActive(false);
-        CloseButton.SetActive(false);
+            if (spriteRenderer.bounds.Contains(mousePosition))
+            {
+                OpenBook.SetActive(true);
+                Debug.Log("BOOK OPENED");
+            }
+        }
     }
 }
