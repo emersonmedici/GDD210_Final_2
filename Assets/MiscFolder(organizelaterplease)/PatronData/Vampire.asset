@@ -16,7 +16,11 @@ MonoBehaviour:
   placeholderColor: {r: 1, g: 1, b: 1, a: 1}
   portrait: {fileID: 580920475227075750, guid: 5d43014067f6e524aa3f9743943fb29f, type: 3}
   nights:
-  - greeting:
+  - order:
+      glass: 4
+      liquid: 1
+      garnish: 4
+    greeting:
     - speaker: Vampire
       text: ...
     - speaker: Vampire
@@ -39,11 +43,15 @@ MonoBehaviour:
         reaction:
         - speaker: Vampire
           text: ...What do you think it is? Tomato juice, you moron?
-  - greeting:
+  - order:
+      glass: 4
+      liquid: 1
+      garnish: 4
+    greeting:
     - speaker: Vampire
       text: It's you again.
     - speaker: Vampire
-      text: (Order here)
+      text: Fetch me a wine glass of O-Negative, garnished with black widows.
     incorrectDrink:
     - speaker: Vampire
       text: You humans can't do anything right.
@@ -62,11 +70,15 @@ MonoBehaviour:
         reaction:
         - speaker: Vampire
           text: I feel like you're insulting me with a reference I'm too old to understand.
-  - greeting:
+  - order:
+      glass: 4
+      liquid: 1
+      garnish: 4
+    greeting:
     - speaker: Vampire
       text: Hey.
     - speaker: Vampire
-      text: (Order here)
+      text: Fetch me a wine glass of O-Negative, garnished with black widows.
     incorrectDrink:
     - speaker: Vampire
       text: Ugh, you humans can't do anything right.
@@ -92,3 +104,5 @@ MonoBehaviour:
         reaction:
         - speaker: Vampire
           text: Excuse me? Do you truly believe that after all my centuries of being on this god forsaken earth, I wouldn't remember that I couldn't go out in the sun!? And I thought you were better then those nasty vermin you call 'the human race.'
+  description: I didn't know that vampires would be so pretentious. That must be what happens to a person after they feed off old rich guy's.
+  causeOfDeath: 

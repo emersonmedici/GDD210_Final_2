@@ -16,7 +16,11 @@ MonoBehaviour:
   placeholderColor: {r: 1, g: 1, b: 1, a: 1}
   portrait: {fileID: 7123932223435111009, guid: 806a3ca92bf4b8941aa8cbc9f19c972f, type: 3}
   nights:
-  - greeting:
+  - order:
+      glass: 1
+      liquid: 4
+      garnish: 3
+    greeting:
     - speaker: Zombie
       text: "Uhhh, where am I?... \nOhh right"
     - speaker: Zombie
@@ -39,11 +43,15 @@ MonoBehaviour:
         reaction:
         - speaker: Zombie
           text: My own what..?
-  - greeting:
+  - order:
+      glass: 1
+      liquid: 4
+      garnish: 3
+    greeting:
     - speaker: Zombie
       text: Hey, I think I remember the usual.
     - speaker: Zombie
-      text: (Order here)
+      text: A tall beer glass of poison sounds good! Throw in some eyeballs too, doctor says I've had too many brains.
     incorrectDrink:
     - speaker: Zombie
       text: PFTT, This taste like sewer, and not even the good kind.
@@ -62,11 +70,15 @@ MonoBehaviour:
         reaction:
         - speaker: Zombie
           text: Uhh no, not particularly. They said even if I did, both of the holes in my skull wouldn't fill in soo...
-  - greeting:
+  - order:
+      glass: 1
+      liquid: 4
+      garnish: 3
+    greeting:
     - speaker: Zombie
       text: Hey, I think I remember the usual.
     - speaker: Zombie
-      text: (Order here)
+      text: A tall beer glass of poison sounds good! Throw in some eyeballs too, doctor says I've had too many brains.
     incorrectDrink:
     - speaker: Zombie
       text: PFTT, This taste like sewer, and not even the good kind.
@@ -92,3 +104,5 @@ MonoBehaviour:
         reaction:
         - speaker: Zombie
           text: Noo, it couldn't have been that. I eat trash all the time and my parents started locking the good stuff away after I ate the rat poison that one time. Ohh well, I'm not to worried about it... They said I should've been dead years ago anyway.
+  description: 'Seems nice enough though not everything''s intact up their... figuratively and literally. '
+  causeOfDeath: 
