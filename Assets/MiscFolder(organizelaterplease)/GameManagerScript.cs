@@ -7,15 +7,19 @@ using UnityEngine.SceneManagement;
 
 public class GameManagerScript : MonoBehaviour
 {
+    [SerializeField] TMP_Text nightLabel;
     [SerializeField] TMP_Text dialogueText;
     [SerializeField] TMP_Text nameText;
     [SerializeField] GameObject barScreen;
 
     [SerializeField] GameObject drinkStationScreen;
 
+    [SerializeField] DrinkStation drinkStation;
+
     [SerializeField] GameObject endScreen;
 
     [SerializeField] List<Patron> patrons;
+    public List<Patron> Patrons => patrons; //read only patrons list for notebook
 
     [SerializeField] int nightCount = 3;
 
@@ -29,13 +33,17 @@ public class GameManagerScript : MonoBehaviour
 
     [SerializeField] GameObject drinkStationButton;
 
-    [SerializeField] GameObject barButton;
+    [SerializeField] Image endingImage;
+    [SerializeField] Sprite goodEndingSprite;
+    [SerializeField] Sprite badEndingSprite;
+
+    //[SerializeField] GameObject barButton;
 
     NightDialogue tonight;
     List<DialogueLine> currentLines; //the lines of dialogue that must be shown right now! retrieve from the patron
     int currentLineIndex;
 
-    [SerializeField] List<GameObject> replyButtons;  // drag both buttons in
+    [SerializeField] List<GameObject> replyButtons; 
     [SerializeField] List<TMP_Text> replyTexts;
 
     int currentPatronIndex = 0;
@@ -99,10 +107,10 @@ public class GameManagerScript : MonoBehaviour
         drinkStationButton.SetActive(false);
         phase = Phase.TakingOrder;
 
-        currentPatron = patrons[currentPatronIndex];   // grab the patron from the list
-        Debug.Log(currentPatron.data.patronName + " walks in!");         // read a field
+        currentPatron = patrons[currentPatronIndex];  
+        Debug.Log(currentPatron.data.patronName + " walks in!");         
 
-        //ShowLines(new List<string> { "Welcome to the bar.", "I'll have something strong.", "It's been a long death." });
+        
 
         patronImage.sprite = currentPatron.data.portrait;
         patronImage.color = currentPatron.data.placeholderColor;
@@ -124,6 +132,7 @@ public class GameManagerScript : MonoBehaviour
         drinkStationButton.SetActive(false);
         PatronVisual.SetActive(false);
         showDrinkStationScreen();
+        drinkStation.Begin(tonight.order);
         phase = Phase.MakingDrink;
         Debug.Log("You're at the drink station. Serve up!");
      
@@ -138,7 +147,7 @@ public class GameManagerScript : MonoBehaviour
         Debug.Log("Right drink! Patron starts talking.");
         //drinkCorrect = true;*/
         perfectDrink = true;
-        barButton.SetActive(true);
+        //barButton.SetActive(true);
     }
 
     public void ServeIncorrect()
@@ -152,11 +161,11 @@ public class GameManagerScript : MonoBehaviour
         currentPatron.happyCustomer = false;
         PatronLeaves();*/
         perfectDrink = false;
-        barButton.SetActive(true);
+        //barButton.SetActive(true);
 
     }
 
-    public void ServeDrink()
+    /*public void ServeDrink()
     {
         if (phase != Phase.MakingDrink) return;
         PatronVisual.SetActive(true);
@@ -182,12 +191,32 @@ public class GameManagerScript : MonoBehaviour
         //ShowLines(currentLines);
         dialogueBox.SetActive(true);
 
+    }*/
+
+    public void ServeDrink(bool drinkWasCorrect)
+    {
+        if (phase != Phase.MakingDrink) return;
+        PatronVisual.SetActive(true);
+        showBarScreen();
+
+        if (drinkWasCorrect)
+        {
+            currentExchangeIndex = 0;
+            StartExchange();
+        }
+        else
+        {
+            phase = Phase.Reacting;
+            currentPatron.happyCustomer = false;
+            ShowLines(tonight.incorrectDrink);
+        }
     }
 
     public void StartExchange()
     {
         if (currentExchangeIndex >= tonight.exchanges.Count)
         {
+            currentPatron.nightsCompleted++;
             LeaveBar();
         } else
         {
@@ -199,25 +228,24 @@ public class GameManagerScript : MonoBehaviour
 
     public void ChooseResponse(int buttonIndex)
     {
-        // 1. Ignore clicks unless we're actually waiting for a reply
+       
         if (phase != Phase.ChoosingResponse) return;
 
-        // 2. Work out which reply the clicked button was showing
+      
         Reply chosen = shownReplies[buttonIndex];
 
-        // 3. The choice is made, so remove the buttons
+     
         foreach (GameObject button in replyButtons)
         {
             button.SetActive(false);
         }
 
-        // 4. A wrong reply means this patron won't come back
         if (!chosen.isCorrect)
         {
             currentPatron.happyCustomer = false;
         }
 
-        // 5. Show the patron's reaction to this specific reply
+
         phase = Phase.Reacting;
         ShowLines(chosen.reaction);
     }
@@ -225,7 +253,7 @@ public class GameManagerScript : MonoBehaviour
 
     public void RespondCorrect()
     {
-        if (phase != Phase.Talking) return;  // ignore clicks at the wrong time
+        if (phase != Phase.Talking) return; 
         phase = Phase.PatronLeaving;
         Debug.Log("Correct response! Patron opens up before leaving for the night. They will come back tomorrow!");
         //responseCorrect = true;
@@ -235,7 +263,7 @@ public class GameManagerScript : MonoBehaviour
 
     public void RespondIncorrect()
     {
-        if (phase != Phase.Talking) return;  // ignore clicks at the wrong time
+        if (phase != Phase.Talking) return; 
         phase = Phase.PatronLeaving;
         Debug.Log("Incorrect response! Patron leaves forever.");
         //responseCorrect = false;
@@ -305,10 +333,12 @@ public class GameManagerScript : MonoBehaviour
         if (checkForLoss() == 0)
         {
             //good end
+            endingImage.sprite = goodEndingSprite;
             Debug.Log("you got the good ending!");
         } else 
         {
             //bad end
+            endingImage.sprite = badEndingSprite;
             Debug.Log("you got the bad ending!");
         }
         //there is room to add more endings in the future
@@ -338,7 +368,8 @@ public class GameManagerScript : MonoBehaviour
         //if (currentPatronIndex != -1)
         //{
             phase = Phase.WaitingForPatron;
-            startPatronInteraction();
+        nightLabel.SetText("Night " + currentNight);
+        startPatronInteraction();
         //} else
         //{
             //Debug.Log("Game over.");
@@ -347,12 +378,12 @@ public class GameManagerScript : MonoBehaviour
 
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         currentNight = 1;
         foreach (Patron p in patrons){
             p.happyCustomer = true;
+            p.nightsCompleted = 0;
         }
         phase = Phase.NightStart;
         StartNight();
@@ -360,7 +391,7 @@ public class GameManagerScript : MonoBehaviour
 
     void ShowLines(List<DialogueLine> lines)
     {
-        // store the lines, set the index to 0, show the box, put line 0 in the text
+      
         if (lines == null || lines.Count == 0)
         {
             linesFinished = true;
@@ -378,16 +409,14 @@ public class GameManagerScript : MonoBehaviour
 
     void SetLine(DialogueLine line)
     {
-        // put line.speaker in the name text, line.text in the dialogue text
+        
         //nameText.SetText(line.speaker);
         dialogueText.SetText(line.text);
     }
 
-    public void AdvanceDialogue()   // public: the DialogueBox button calls this
+    public void AdvanceDialogue()   
     {
-        // move to the next line
-        // if there is one: show it
-        // if not: hide the box, then call OnLinesFinished()
+     
         if (linesFinished) return;
 
         currentLineIndex++;
@@ -423,16 +452,16 @@ public class GameManagerScript : MonoBehaviour
 
     void OnLinesFinished()
     {
-        // switch on phase: what happens next depends on what the patron was saying
+        //what happens next depends on what the patron was saying
         switch (phase)
         {
             case Phase.TakingOrder:
-                // the order is done: show the drink station button
+       
                 drinkStationButton.SetActive(true);
                 break;
 
             case Phase.Talking:
-                // the conversation is done: show the two response buttons
+    
                 phase = Phase.ChoosingResponse;
                 shownReplies = new List<Reply>(currentExchange.replies);
                 if (Random.Range(0, 2) == 1)
@@ -441,12 +470,12 @@ public class GameManagerScript : MonoBehaviour
                 }
                 for (int i = 0; i < replyButtons.Count; i++)
                 {
-                    if (i < shownReplies.Count)        // is there a reply for this button?
+                    if (i < shownReplies.Count)       
                     {
                         replyTexts[i].SetText(shownReplies[i].text);
                         replyButtons[i].SetActive(true);
                     }
-                    else                               // no reply for this button, so hide it
+                    else                               
                     {
                         replyButtons[i].SetActive(false);
                     }
@@ -455,7 +484,7 @@ public class GameManagerScript : MonoBehaviour
                 break;
 
             case Phase.Reacting:
-                // their reaction is done: the patron leaves
+
                 if (currentPatron.happyCustomer == false)
                 {
                     LeaveBar();

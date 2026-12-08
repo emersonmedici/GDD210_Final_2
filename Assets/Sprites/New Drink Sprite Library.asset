@@ -1,0 +1,351 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ed2ab22dd0a74e48b193cb5b451ca60, type: 3}
+  m_Name: New Drink Sprite Library
+  m_EditorClassIdentifier: Assembly-CSharp::DrinkSpriteLibrary
+  entries:
+  - glass: 1
+    liquid: 0
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 13f7680e7fe20b146ae82ff7f0e53b77, type: 3}
+  - glass: 1
+    liquid: 1
+    garnish: 0
+    sprite: {fileID: 21300000, guid: c54c291737c1b0a4ea8ea6f74cc2bc52, type: 3}
+  - glass: 1
+    liquid: 2
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 4830fb19b3ab82c45baf456ff3c0bb8b, type: 3}
+  - glass: 1
+    liquid: 3
+    garnish: 0
+    sprite: {fileID: 21300000, guid: d0be829ec930bbd4ba881cda0e6ad503, type: 3}
+  - glass: 1
+    liquid: 4
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 0f2fb3ea190201a469c45ed03abde4b8, type: 3}
+  - glass: 1
+    liquid: 1
+    garnish: 1
+    sprite: {fileID: 21300000, guid: b9f3077f7ef2c0d4b96044c4b0ad5054, type: 3}
+  - glass: 1
+    liquid: 1
+    garnish: 3
+    sprite: {fileID: 21300000, guid: e2b068fdd9e19af4484beaa3077d8586, type: 3}
+  - glass: 1
+    liquid: 1
+    garnish: 2
+    sprite: {fileID: 21300000, guid: c77013541e0bd12408555dda876d87d6, type: 3}
+  - glass: 1
+    liquid: 1
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 2afb44ed1289b2e41b775817b227eb35, type: 3}
+  - glass: 1
+    liquid: 2
+    garnish: 1
+    sprite: {fileID: 21300000, guid: a0a4f87324dd74748939fbb1f8cbff65, type: 3}
+  - glass: 1
+    liquid: 2
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 12a04f8655af44b4eae195ac9f64747a, type: 3}
+  - glass: 1
+    liquid: 2
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 92954e219000dd34789528d9f2b3c687, type: 3}
+  - glass: 1
+    liquid: 2
+    garnish: 4
+    sprite: {fileID: 21300000, guid: a48d2293d74471645a43e2c168425110, type: 3}
+  - glass: 1
+    liquid: 3
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 699d79270e2056e4ca43ca4a471ca50d, type: 3}
+  - glass: 1
+    liquid: 3
+    garnish: 2
+    sprite: {fileID: 21300000, guid: e9226e00c4a44ae4e826d4ab0e1c95e5, type: 3}
+  - glass: 1
+    liquid: 3
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 8ec75664f523b6345acd4a1bfa58f32a, type: 3}
+  - glass: 1
+    liquid: 3
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 9d940dcb0ceb6724f976fd6db5cbce5d, type: 3}
+  - glass: 1
+    liquid: 4
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 420b75f5bce86be40a4ffd65bd9de1c5, type: 3}
+  - glass: 1
+    liquid: 4
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 0f7354d04b22013489f4e1903e1e68b5, type: 3}
+  - glass: 1
+    liquid: 4
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 346d399df907b9248be7aa661ee3aeb8, type: 3}
+  - glass: 1
+    liquid: 4
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 5ee344bb5493c88498280e569173c568, type: 3}
+  - glass: 2
+    liquid: 0
+    garnish: 0
+    sprite: {fileID: 21300000, guid: ea7ebc4dfc1e0c04389fde911debdc46, type: 3}
+  - glass: 2
+    liquid: 1
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 19a6aafceeb4bf44686f9e651516eab2, type: 3}
+  - glass: 2
+    liquid: 2
+    garnish: 0
+    sprite: {fileID: 21300000, guid: d7cfa672d35067c49a4f7553bd748696, type: 3}
+  - glass: 2
+    liquid: 3
+    garnish: 0
+    sprite: {fileID: 21300000, guid: b4890891aa6bcdd4dafe57f193663c17, type: 3}
+  - glass: 2
+    liquid: 4
+    garnish: 0
+    sprite: {fileID: 21300000, guid: f9fbda7aec6fe964e892db6f75149118, type: 3}
+  - glass: 2
+    liquid: 1
+    garnish: 1
+    sprite: {fileID: 21300000, guid: b389076bb6181534bb152679b17e8eec, type: 3}
+  - glass: 2
+    liquid: 1
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 2576f7c5850830241a176d293a5d0c7d, type: 3}
+  - glass: 2
+    liquid: 1
+    garnish: 3
+    sprite: {fileID: 21300000, guid: e723b439debb0384ba8b40942200c744, type: 3}
+  - glass: 2
+    liquid: 1
+    garnish: 4
+    sprite: {fileID: 21300000, guid: aba48f224bab72645a66fa4c7448f204, type: 3}
+  - glass: 2
+    liquid: 2
+    garnish: 1
+    sprite: {fileID: 21300000, guid: b16ee7a7a4f9af940a5c71e4c8b42ae0, type: 3}
+  - glass: 2
+    liquid: 2
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 4851add60ca7ee0448e2dc7f4dcd5af4, type: 3}
+  - glass: 2
+    liquid: 2
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 4e3ff7785f8a62e4f8d2229b3723ce12, type: 3}
+  - glass: 2
+    liquid: 2
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 8710bf1bd221b9845bc7830adf2b6d86, type: 3}
+  - glass: 2
+    liquid: 3
+    garnish: 1
+    sprite: {fileID: 21300000, guid: d67a0dfbc792f74418215cd5f7da8916, type: 3}
+  - glass: 2
+    liquid: 3
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 5a23563952e0faa4bb1575fb4a447442, type: 3}
+  - glass: 2
+    liquid: 3
+    garnish: 3
+    sprite: {fileID: 21300000, guid: f2e5d1af99be0e845b30c870f7d1d46e, type: 3}
+  - glass: 2
+    liquid: 3
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 24cb461b0f465cc4d8fee4d6097c0749, type: 3}
+  - glass: 2
+    liquid: 4
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 673bc059f29aa7a4e915652df90fbae2, type: 3}
+  - glass: 2
+    liquid: 4
+    garnish: 2
+    sprite: {fileID: 21300000, guid: b132a3e91d645fa48a13053caf6fa459, type: 3}
+  - glass: 2
+    liquid: 4
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 1a422643ac4b05f4486bb10e19c1f860, type: 3}
+  - glass: 2
+    liquid: 4
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 9e9201a74c0735c46bc165f2ed2a2e0b, type: 3}
+  - glass: 3
+    liquid: 0
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 80deda09fa64d5840977330a1ee35f77, type: 3}
+  - glass: 3
+    liquid: 1
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 719394ecfe678d94cbf9afd69ba51716, type: 3}
+  - glass: 3
+    liquid: 2
+    garnish: 0
+    sprite: {fileID: 21300000, guid: ebdcf3d9c0d8988448e8e8217abc2065, type: 3}
+  - glass: 3
+    liquid: 3
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 5d5126dfa08483646a01cadaddb92679, type: 3}
+  - glass: 3
+    liquid: 4
+    garnish: 0
+    sprite: {fileID: 21300000, guid: c897556bec63cc244a69109f22597957, type: 3}
+  - glass: 3
+    liquid: 1
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 5126b9eb4606a29429a6c8c223596e49, type: 3}
+  - glass: 3
+    liquid: 1
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 25831416c9d8f0f49ae789a0f76be025, type: 3}
+  - glass: 3
+    liquid: 1
+    garnish: 3
+    sprite: {fileID: 21300000, guid: aac35ed727ef0644b9a93c95655f7e4d, type: 3}
+  - glass: 3
+    liquid: 1
+    garnish: 4
+    sprite: {fileID: 21300000, guid: d67599a6fbf2caa459f5984b065ad959, type: 3}
+  - glass: 3
+    liquid: 2
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 4cb346ef30e417e4f8ed207a37d8fb6d, type: 3}
+  - glass: 3
+    liquid: 2
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 730410a71fb054848bcdec896243cfc0, type: 3}
+  - glass: 3
+    liquid: 2
+    garnish: 3
+    sprite: {fileID: 21300000, guid: ab78101753bb99a49871e0b3e27cfa82, type: 3}
+  - glass: 3
+    liquid: 2
+    garnish: 4
+    sprite: {fileID: 21300000, guid: e5e99f7e5aefe454d890ef420fac655f, type: 3}
+  - glass: 3
+    liquid: 3
+    garnish: 1
+    sprite: {fileID: 21300000, guid: e821fd206fcfbb14dbd83deee66a601c, type: 3}
+  - glass: 3
+    liquid: 3
+    garnish: 2
+    sprite: {fileID: 21300000, guid: e741bd5602aa69e4498465b063a813b6, type: 3}
+  - glass: 3
+    liquid: 3
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 1d4789bbfaef83c4cbb531a27e89b3fb, type: 3}
+  - glass: 3
+    liquid: 3
+    garnish: 4
+    sprite: {fileID: 21300000, guid: c138b3dc229afce41909e4e3e1dbdffb, type: 3}
+  - glass: 3
+    liquid: 4
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 923d28e6f63239b48b9e8f0aff9a7ef6, type: 3}
+  - glass: 3
+    liquid: 4
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 6452da20aebf8b2419bed8dc79b491eb, type: 3}
+  - glass: 3
+    liquid: 4
+    garnish: 3
+    sprite: {fileID: 21300000, guid: b40648bfefe012349a05d9c3b60a87b3, type: 3}
+  - glass: 3
+    liquid: 4
+    garnish: 4
+    sprite: {fileID: 21300000, guid: da4c291e43e03724fb2a33fcf73f8949, type: 3}
+  - glass: 4
+    liquid: 0
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 318fb4fce2d83c841b76c3a024b8fc53, type: 3}
+  - glass: 4
+    liquid: 1
+    garnish: 0
+    sprite: {fileID: 21300000, guid: f026c04ddcf2fff41ad61bb11275beda, type: 3}
+  - glass: 4
+    liquid: 2
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 7bd87c1fdb631eb4d93a3049938af7c5, type: 3}
+  - glass: 4
+    liquid: 3
+    garnish: 0
+    sprite: {fileID: 21300000, guid: d791aed1b58f52349863c52a3296ad4d, type: 3}
+  - glass: 4
+    liquid: 4
+    garnish: 0
+    sprite: {fileID: 21300000, guid: 83b7840510089744ba4b8303a43baedb, type: 3}
+  - glass: 4
+    liquid: 1
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 1dd4ac53fa3950d499ded9d2a85a9c4e, type: 3}
+  - glass: 4
+    liquid: 1
+    garnish: 2
+    sprite: {fileID: 21300000, guid: f4f3714e53ac4334b8d46377c42706a2, type: 3}
+  - glass: 4
+    liquid: 1
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 834e1befaefe4454d81792f20c2b5066, type: 3}
+  - glass: 4
+    liquid: 1
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 750c2b630c8409d409786b0aae70c9e6, type: 3}
+  - glass: 4
+    liquid: 2
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 28e229961c60d4f4885ede9740d3af18, type: 3}
+  - glass: 4
+    liquid: 2
+    garnish: 2
+    sprite: {fileID: 21300000, guid: b98235d5952fdce4f9d563bb9f842bab, type: 3}
+  - glass: 4
+    liquid: 2
+    garnish: 3
+    sprite: {fileID: 21300000, guid: ad2c61f3d0ec2cc4498116367aefefee, type: 3}
+  - glass: 4
+    liquid: 2
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 7cc61246ef7d7d14daf5cf345760d680, type: 3}
+  - glass: 4
+    liquid: 3
+    garnish: 1
+    sprite: {fileID: 21300000, guid: a61dba5d34a04e842910c8d22d53c9e3, type: 3}
+  - glass: 4
+    liquid: 3
+    garnish: 2
+    sprite: {fileID: 21300000, guid: ad13271cfaad91048b266fec537c7256, type: 3}
+  - glass: 4
+    liquid: 3
+    garnish: 3
+    sprite: {fileID: 21300000, guid: 5b6e9ba63a4cb7442868d721972aa441, type: 3}
+  - glass: 4
+    liquid: 3
+    garnish: 4
+    sprite: {fileID: 21300000, guid: 792f99b508090d2479d7b6c346ccacec, type: 3}
+  - glass: 4
+    liquid: 4
+    garnish: 1
+    sprite: {fileID: 21300000, guid: 74b65365ec765474d88a6b8905412bc6, type: 3}
+  - glass: 4
+    liquid: 4
+    garnish: 2
+    sprite: {fileID: 21300000, guid: 64abd545ca70160459301570e4808c8d, type: 3}
+  - glass: 4
+    liquid: 4
+    garnish: 3
+    sprite: {fileID: 21300000, guid: d19ee71b63b30a84a817ebd01358e3d6, type: 3}
+  - glass: 4
+    liquid: 4
+    garnish: 4
+    sprite: {fileID: 21300000, guid: ab583a92d6af6be459c78d210c27d2c7, type: 3}

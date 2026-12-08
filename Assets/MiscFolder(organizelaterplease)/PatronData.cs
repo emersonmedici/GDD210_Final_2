@@ -8,11 +8,16 @@ public class PatronData : ScriptableObject
     public Color placeholderColor = Color.white;
     public Sprite portrait;
     public List<NightDialogue> nights;   // element 0 = night 1
+
+    //notebook stuffs
+    [TextArea(3, 10)] public string description;
+    [TextArea(3, 10)] public string causeOfDeath;
 }
 
 [System.Serializable]
 public class NightDialogue
 {
+    public DrinkOrder order;
     public List<DialogueLine> greeting;
 
     public List<DialogueLine> incorrectDrink;
