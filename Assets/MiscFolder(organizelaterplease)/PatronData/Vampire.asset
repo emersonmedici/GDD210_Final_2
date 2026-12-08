@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47689ee5150097542b62798d0e833c69, type: 3}
+  m_Name: Vampire
+  m_EditorClassIdentifier: Assembly-CSharp::PatronData
+  patronName: Vampire
+  placeholderColor: {r: 1, g: 0, b: 0, a: 1}
+  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  nights:
+  - greeting:
+    - speaker: Vampire
+      text: ...
+    - speaker: Vampire
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Vampire
+      text: Ugh, you humans can't do anything right.
+    exchanges:
+    - lines:
+      - speaker: Vampire
+        text: This is... passable.
+      replies:
+      - text: Did you get hungry on the way here, or is that just your typical night wear?
+        isCorrect: 1
+        reaction:
+        - speaker: Vampire
+          text: ...I've learned that most humans' blood tastes... well, less then ideal. So when I find one that doesn't taste like pure lead, I tend to indulge myself a bit more then I should. Thank you for asking.
+      - text: Is that blood?!
+        isCorrect: 0
+        reaction:
+        - speaker: Vampire
+          text: ...What do you think it is? Tomato juice, you moron?
+  - greeting:
+    - speaker: Vampire
+      text: It's you again.
+    - speaker: Vampire
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Vampire
+      text: You humans can't do anything right.
+    exchanges:
+    - lines:
+      - speaker: Vampire
+        text: At least humans can do some things right
+      replies:
+      - text: 'What''s with your vendetta against humans? '
+        isCorrect: 1
+        reaction:
+        - speaker: Vampire
+          text: Humans are obnoxious creatures who would rather poison themselves then lead productive lives. Though, I suppose you're a possible exception; At the very least, you know how to make drinks right.
+      - text: Do you go Bleh Bleh Bleh like that one guy?
+        isCorrect: 0
+        reaction:
+        - speaker: Vampire
+          text: I feel like you're insulting me with a reference I'm too old to understand.
+  - greeting:
+    - speaker: Vampire
+      text: Hey.
+    - speaker: Vampire
+      text: (Order here)
+    incorrectDrink:
+    - speaker: Vampire
+      text: Ugh, you humans can't do anything right.
+    exchanges:
+    - lines:
+      - speaker: Vampire
+        text: At least humans can do some things right
+      replies:
+      - text: How'd you get here, anyway?
+        isCorrect: 1
+        reaction:
+        - speaker: Vampire
+          text: How am I supposed to remember such a trivial thing? I can barely remember the first time.
+    - lines: []
+      replies:
+      - text: Do you think that picky apatite of yours got the best of you?
+        isCorrect: 1
+        reaction:
+        - speaker: Vampire
+          text: That's not... entirely out of the realm of possibility. There were long stretches time where I wouldn't eat, and after those periods, I wasn't that subtle about going after my prey. I must've gotten out of hand and killed someone that people actually cared about... Maybe it was you? Pff, doubt it. It's not that small of a world. Though, if I did, know that I'm sorry.
+      - text: Do you think you went out in the sun without an umbrella?
+        isCorrect: 0
+        reaction:
+        - speaker: Vampire
+          text: Excuse me? Do you truly believe that after all my centuries of being on this god forsaken earth, I wouldn't remember that I couldn't go out in the sun!? And I thought you were better then those nasty vermin you call 'the human race.'
