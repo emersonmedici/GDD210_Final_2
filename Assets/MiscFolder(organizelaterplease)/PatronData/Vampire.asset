@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Vampire
   m_EditorClassIdentifier: Assembly-CSharp::PatronData
   patronName: Vampire
-  placeholderColor: {r: 1, g: 0, b: 0, a: 1}
-  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  placeholderColor: {r: 1, g: 1, b: 1, a: 1}
+  portrait: {fileID: 580920475227075750, guid: 5d43014067f6e524aa3f9743943fb29f, type: 3}
   nights:
   - greeting:
     - speaker: Vampire
       text: ...
     - speaker: Vampire
-      text: (Order here)
+      text: 'Fetch me a wine glass of O-Negative, garnished with black widows. '
     incorrectDrink:
     - speaker: Vampire
       text: Ugh, you humans can't do anything right.

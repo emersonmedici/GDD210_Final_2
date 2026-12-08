@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Werewolf
   m_EditorClassIdentifier: Assembly-CSharp::PatronData
   patronName: B
-  placeholderColor: {r: 0.47018424, g: 0.25, b: 1, a: 1}
-  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  placeholderColor: {r: 1, g: 1, b: 1, a: 1}
+  portrait: {fileID: -9082323107156122490, guid: 02633bbcce7d6004cb44614ef72dd52c, type: 3}
   nights:
   - greeting:
     - speaker: Werewolf
       text: Evenin', sugar.
     - speaker: Werewolf
-      text: (Order here)
+      text: Could you be a dear and make me some bones on the rocks? Extra bone broth, please!
     incorrectDrink:
     - speaker: Werewolf
       text: This ain't what I ordered! I'll be goin'.

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: Zombie
   m_EditorClassIdentifier: Assembly-CSharp::PatronData
   patronName: C
-  placeholderColor: {r: 0.11154604, g: 1, b: 0, a: 1}
-  portrait: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  placeholderColor: {r: 1, g: 1, b: 1, a: 1}
+  portrait: {fileID: 7123932223435111009, guid: 806a3ca92bf4b8941aa8cbc9f19c972f, type: 3}
   nights:
   - greeting:
     - speaker: Zombie
       text: "Uhhh, where am I?... \nOhh right"
     - speaker: Zombie
-      text: (Order here)
+      text: A tall beer glass of poison sounds good! Throw in some eyeballs too, doctor says I've had too many brains.
     incorrectDrink:
     - speaker: Zombie
       text: PFTT, This taste like sewer, and not even the good kind.
