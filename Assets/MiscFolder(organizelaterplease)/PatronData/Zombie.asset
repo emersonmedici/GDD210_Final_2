@@ -33,7 +33,9 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Zombie
-          text: Yeahh, when I was little I would get into cabinets and drink all the pretty liquids in the bottles when no one was looking... They said that's how I can eat puffer fish, but I'm don't know how that's related.
+          text: 'Yeahh, when I was little I would get into cabinets and drink all the pretty liquids in the bottles when no one was looking... '
+        - speaker: Zombie
+          text: They said that's how I can eat puffer fish, but I'm don't know how that's related.
       - text: Well, to each their own I guess?
         isCorrect: 0
         reaction:
@@ -56,7 +58,11 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Zombie
-          text: Oh no, I'm fine. I've had memory Issues even before I came here. I used to live near the water but I was really scared of it, but then a guy in a white coat came one day and uhh... I don't really remember it that well, but after that I wasn't scared of anything anymore and had a lot more headaches.
+          text: 'Oh no, I''m fine. I''ve had memory Issues even before I came here. '
+        - speaker: Zombie
+          text: ' I used to live near the water but I was really scared of it, but then a guy in a white coat came one day and uhh... '
+        - speaker: Zombie
+          text: I don't really remember it that well, but after that I wasn't scared of anything anymore and had a lot more headaches.
       - text: Because you're a zombie, do you eat a lot of brains?
         isCorrect: 0
         reaction:
@@ -79,16 +85,32 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Zombie
-          text: Ehh, I don't know. We went fishing one day, and I looked in the water, and saw something that didn't look like me in the reflection, and it was all fuzzy after that.
+          text: ' We went fishing one day, and I looked in the water, '
+        - speaker: Zombie
+          text: and saw something that didn't look like me in the reflection, and it was all fuzzy after that.
     - lines: []
       replies:
       - text: Do you think you got dragged under the water by that thing you saw?
         isCorrect: 1
         reaction:
         - speaker: Zombie
-          text: That's possible. That thing I saw did have a lot of teeth. I think I saw it after my they told me not to look over the side of the boat... I was kind of curious by what he meant by "scary fish monster." The thing I saw wasn't even that scary; I even tried petting it, but I forgot which hand I used. I'll figure it one day though, even if it kills me.
+          text: 'That''s possible. That thing I saw did have a lot of teeth. I think I saw it after my they told me not to look over the side of the boat... '
+        - speaker: Zombie
+          text: I was kind of curious by what he meant by "scary fish monster." The thing I saw wasn't even that scary.
+        - speaker: Zombie
+          text: I even tried petting it, but I forgot which hand I used. I'll figure it one day though, even if it kills me.
       - text: Maybe you ate something toxic on the boat that might have killed you.
         isCorrect: 0
         reaction:
         - speaker: Zombie
+<<<<<<< Updated upstream
           text: Noo, it couldn't have been that. I eat trash all the time and my parents started locking the good stuff away after I ate the rat poison that one time. Ohh well, I'm not to worried about it... They said I should've been dead years ago anyway.
+=======
+          text: Noo, it couldn't have been that.
+        - speaker: Zombie
+          text: ' I eat trash all the time and my parents started locking the good stuff away after I ate the rat poison that one time. '
+        - speaker: Zombie
+          text: Ohh well, I'm not to worried about it... They said I should've been dead years ago anyway.
+  description: 'Seems nice enough though not everything''s intact up their... figuratively and literally. '
+  causeOfDeath: 
+>>>>>>> Stashed changes
