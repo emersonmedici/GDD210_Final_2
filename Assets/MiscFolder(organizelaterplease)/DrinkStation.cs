@@ -16,6 +16,10 @@ public class DrinkStation : MonoBehaviour
     [SerializeField] Vector2 rocksOffset;
     [SerializeField] Vector2 wineOffset;
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip clickSound;
+    [SerializeField] private AudioClip glassSound;
+
     enum Step { Idle, ChoosingGlass, ChoosingLiquid, ChoosingGarnish, ReadyToServe }
     Step step = Step.Idle;
 
@@ -46,6 +50,7 @@ public class DrinkStation : MonoBehaviour
     public void SelectGlass(int type)
     {
         if (step != Step.ChoosingGlass) return;
+        audioSource.PlayOneShot(glassSound);
         chosenGlass = (GlassType)type;
         UpdateDrinkSprite();
         step = Step.ChoosingLiquid;
@@ -55,6 +60,7 @@ public class DrinkStation : MonoBehaviour
     public void SelectLiquid(int type)
     {
         if (step != Step.ChoosingLiquid) return;
+        audioSource.PlayOneShot(glassSound);
         chosenLiquid = (LiquidType)type;
         // LATER: fill minigame would start here, it sets fillSucceeded and then runs the next three lines when the player confirms
         UpdateDrinkSprite();
@@ -65,6 +71,7 @@ public class DrinkStation : MonoBehaviour
     public void SelectGarnish(int type)
     {
         if (step != Step.ChoosingGarnish) return;
+        audioSource.PlayOneShot(glassSound);
         chosenGarnish = (GarnishType)type;
         // LATER: garnish drop minigame would start here, it sets dropSucceeded and then runs the lines below when the player confirms
         UpdateDrinkSprite();
@@ -76,6 +83,8 @@ public class DrinkStation : MonoBehaviour
     public void Serve()
     {
         if (step != Step.ReadyToServe) return;
+
+        audioSource.PlayOneShot(clickSound);
 
         bool correct = chosenGlass == order.glass
                     && chosenLiquid == order.liquid

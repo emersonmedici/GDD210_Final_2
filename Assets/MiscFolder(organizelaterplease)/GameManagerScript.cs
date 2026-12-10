@@ -37,6 +37,10 @@ public class GameManagerScript : MonoBehaviour
     [SerializeField] Sprite goodEndingSprite;
     [SerializeField] Sprite badEndingSprite;
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip clickSound;
+    [SerializeField] private AudioClip textSound;
+
     //[SerializeField] GameObject barButton;
 
     NightDialogue tonight;
@@ -82,6 +86,7 @@ public class GameManagerScript : MonoBehaviour
 
     public void showDrinkStationScreen()
     {
+        audioSource.PlayOneShot(clickSound);
         barScreen.SetActive(false);
         endScreen.SetActive(false);
         dialogueBox.SetActive(false);
@@ -97,6 +102,8 @@ public class GameManagerScript : MonoBehaviour
 
     public void sceneChangeTitleScene()
     {
+        audioSource.PlayOneShot(clickSound);
+
         SceneManager.LoadScene(titleSceneName);
     }
 
@@ -129,6 +136,9 @@ public class GameManagerScript : MonoBehaviour
     public void goToDrinkStation()
     {
         if (phase != Phase.TakingOrder) return;
+
+        audioSource.PlayOneShot(clickSound);
+
         drinkStationButton.SetActive(false);
         PatronVisual.SetActive(false);
         showDrinkStationScreen();
@@ -430,6 +440,11 @@ public class GameManagerScript : MonoBehaviour
             linesFinished = true;
             OnLinesFinished();
         }
+    }
+
+    public void playClickSound()
+    {
+        audioSource.PlayOneShot(textSound);
     }
 
     void LeaveBar()
