@@ -31,3 +31,4 @@ Desktop.ini
 *.svclog
 *.pdb
 Packages/packages-lock.json
+ProjectSettings/ProjectVersion.txt
