@@ -30,3 +30,4 @@ Desktop.ini
 *.booproj
 *.svclog
 *.pdb
+Packages/packages-lock.json
