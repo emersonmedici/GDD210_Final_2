@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47689ee5150097542b62798d0e833c69, type: 3}
   m_Name: Vampire
   m_EditorClassIdentifier: Assembly-CSharp::PatronData
-  patronName: Vampire
+  patronName: The Vampire
   placeholderColor: {r: 1, g: 1, b: 1, a: 1}
   portrait: {fileID: 580920475227075750, guid: 5d43014067f6e524aa3f9743943fb29f, type: 3}
   nights:
@@ -37,7 +37,9 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Vampire
-          text: ...I've learned that most humans' blood tastes... well, less then ideal. So when I find one that doesn't taste like pure lead, I tend to indulge myself a bit more then I should. Thank you for asking.
+          text: '...I''ve learned that most humans'' blood tastes... well, less then ideal. '
+        - speaker: Vampire
+          text: So when I find one that doesn't taste like pure lead, I tend to indulge myself a bit more then I should. Thank you for asking.
       - text: Is that blood?!
         isCorrect: 0
         reaction:
@@ -64,7 +66,9 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Vampire
-          text: Humans are obnoxious creatures who would rather poison themselves then lead productive lives. Though, I suppose you're a possible exception; At the very least, you know how to make drinks right.
+          text: 'Humans are obnoxious creatures who would rather poison themselves then lead productive lives. '
+        - speaker: Vampire
+          text: Though, I suppose you're a possible exception; At the very least, you know how to make drinks right.
       - text: Do you go Bleh Bleh Bleh like that one guy?
         isCorrect: 0
         reaction:
@@ -98,11 +102,21 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Vampire
-          text: That's not... entirely out of the realm of possibility. There were long stretches time where I wouldn't eat, and after those periods, I wasn't that subtle about going after my prey. I must've gotten out of hand and killed someone that people actually cared about... Maybe it was you? Pff, doubt it. It's not that small of a world. Though, if I did, know that I'm sorry.
+          text: 'That''s not... entirely out of the realm of possibility. '
+        - speaker: Vampire
+          text: 'There were long stretches time where I wouldn''t eat, and after those periods, I wasn''t that subtle about going after my prey.  '
+        - speaker: Vampire
+          text: 'I must''ve gotten out of hand and killed someone that people actually cared about... Maybe it was you?  '
+        - speaker: Vampire
+          text: Pff, doubt it. It's not that small of a world. Though, if I did, know that I'm sorry.
       - text: Do you think you went out in the sun without an umbrella?
         isCorrect: 0
         reaction:
         - speaker: Vampire
-          text: Excuse me? Do you truly believe that after all my centuries of being on this god forsaken earth, I wouldn't remember that I couldn't go out in the sun!? And I thought you were better then those nasty vermin you call 'the human race.'
+          text: 'Excuse me? '
+        - speaker: Vampire
+          text: 'Do you think that after my centuries of being on this god forsaken earth, I''d forget that I can''t go out in the sun!? '
+        - speaker: Vampire
+          text: And I thought you were better then those nasty vermin you call 'the human race.'
   description: I didn't know that vampires would be so pretentious. That must be what happens to a person after they feed off old rich guy's.
   causeOfDeath: 

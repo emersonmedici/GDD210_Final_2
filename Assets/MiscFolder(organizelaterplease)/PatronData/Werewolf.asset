@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47689ee5150097542b62798d0e833c69, type: 3}
   m_Name: Werewolf
   m_EditorClassIdentifier: Assembly-CSharp::PatronData
-  patronName: B
+  patronName: The Werewolf
   placeholderColor: {r: 1, g: 1, b: 1, a: 1}
   portrait: {fileID: -9082323107156122490, guid: 02633bbcce7d6004cb44614ef72dd52c, type: 3}
   nights:
@@ -44,7 +44,9 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Werewolf
-          text: "Aw, bless your heart. I\u2019m just a southern belle a long ways from home. The full moons shined so bright way out in the farmland. Look at me, gettin\u2019 all wistful. I best be off. You take care, love."
+          text: "Aw, bless your heart. I\u2019m just a southern belle a long ways from home. The full moons shined so bright way out in the farmland. "
+        - speaker: Werewolf
+          text: "Look at me, gettin\u2019 all wistful. I best be off. You take care, love."
   - order:
       glass: 3
       liquid: 2
@@ -66,12 +68,18 @@ MonoBehaviour:
         isCorrect: 0
         reaction:
         - speaker: Werewolf
-          text: "Huh? I ain\u2019t ever been lonely. I had plenty folks around me! Lone wolf\u2026 sigh\u2026 I\u2019m sorry. I gotta get goin\u2019. "
+          text: "Huh? I ain\u2019t ever been lonely. I had plenty folks around me!  "
+        - speaker: Werewolf
+          text: "Lone wolf\u2026 sigh\u2026 I\u2019m sorry. I gotta get goin\u2019."
       - text: So are you from the rural south? Farm girl, maybe?
         isCorrect: 1
         reaction:
         - speaker: Werewolf
-          text: "Oh, you seen right through me! I has a big ol\u2019 farm. Lots of space to run wild, clear night sky, tons of farm animals\u2026 Well, at least there was. I was always tendon\u2019 to \u2018em or huntin\u2019 with my pa. Oh, Pa\u2026 But I\u2019m yammerin\u2019 on and on! I gotta head on out, now. Thanks ya, sweetheart.\n"
+          text: "Oh, you seen right through me! I has a big ol\u2019 farm. Lots of space to run wild, clear night sky, tons of farm animals\u2026  "
+        - speaker: Werewolf
+          text: "Well, at least there was. I was always tendin\u2019 to \u2018em or huntin\u2019 with my pa. Oh, Pa\u2026 "
+        - speaker: Werewolf
+          text: "But I\u2019m yammerin\u2019 on and on! I gotta head on out, now. Thanks ya, sweetheart.\n"
   - order:
       glass: 3
       liquid: 2
@@ -93,18 +101,28 @@ MonoBehaviour:
         isCorrect: 1
         reaction:
         - speaker: Werewolf
-          text: "Well, shucks, I don\u2019t rightly know. It was a full moon, and I was havin\u2019 my supper, well, second supper\u2026 Them old pigs didn\u2019t know what hit \u2018em! Then I heard a big BANG! \u2026that\u2019s alls i remember. Next thing a knew I was here."
+          text: "Well, shucks, I don\u2019t rightly know. It was a full moon, and I was havin\u2019 my supper, well, second supper\u2026 "
+        - speaker: Werewolf
+          text: "Them old pigs didn\u2019t know what hit \u2018em! Then I heard a big BANG! \u2026that\u2019s alls i remember. Next thing a knew I was here."
     - lines: []
       replies:
       - text: Maybe your pigs stomped you to death?
         isCorrect: 0
         reaction:
         - speaker: Werewolf
-          text: "As if some dumb pigs could\u2019a killed me! You\u2019ve got me all wrong, sugar. Well, I guess we\u2019ll never really know, huh? \u2018Night, hon. "
+          text: "As if some dumb pigs could\u2019a killed me! You\u2019ve got me all wrong, sugar.  "
+        - speaker: Werewolf
+          text: "Well, I guess we\u2019ll never really know, huh? \u2018Night, hon."
       - text: "Do you think your pa might\u2019ve shot you?"
         isCorrect: 1
         reaction:
         - speaker: Werewolf
-          text: "Oh dear! My pa was a hunter\u2026 I used his guns myself. He noticed them farm animals dissapearin\u2019 and that\u2019s when we got to growin\u2019 a little more\u2026 distant. I s\u2019pose if he caught me feedin\u2019 he would\u2019a dunnit. I can\u2019t believe I never put it together\u2026 Thank you for bringin\u2019 me this closure, sugar. You\u2019re a good kid. "
+          text: "Oh dear! My pa was a hunter\u2026 I used his guns myself. He noticed them farm animals dissapearin\u2019 and that\u2019s when we got to growin\u2019 a little more\u2026 distant. "
+        - speaker: Werewolf
+          text: "He noticed them farm animals dissapearin\u2019 and that\u2019s when we got to growin\u2019 a little more\u2026 distant.  "
+        - speaker: Werewolf
+          text: "I s\u2019pose if he caught me feedin\u2019 he would\u2019a dunnit. I can\u2019t believe I never put it together\u2026"
+        - speaker: Werewolf
+          text: "Thank you for bringin\u2019 me this closure, sugar. You\u2019re a good kid."
   description: She doesn't like being reminded about being part dog but I guess that's like reminding the sun that its hot.
   causeOfDeath: 

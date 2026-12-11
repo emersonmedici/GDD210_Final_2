@@ -18,6 +18,8 @@ public class NotebookScript : MonoBehaviour
 
     [Header("Spread page")]
     [SerializeField] Image spreadPortrait;
+
+    [SerializeField] TMP_Text nameText;
     [SerializeField] TMP_Text descriptionText;
     [SerializeField] TMP_Text causeOfDeathText;
 
@@ -56,7 +58,7 @@ public class NotebookScript : MonoBehaviour
             else
             {
                 patronImages[i].sprite = null;          // empty square
-                patronImages[i].color = Color.gray;
+                patronImages[i].color = Color.clear;
             }
         }
     }
@@ -72,7 +74,9 @@ public class NotebookScript : MonoBehaviour
         spreadPortrait.sprite = p.data.portrait;
         spreadPortrait.color = p.data.portrait != null ? Color.white : p.data.placeholderColor;
 
-        descriptionText.SetText(p.nightsCompleted >= 2 ? p.data.description : "???");
-        causeOfDeathText.SetText(p.nightsCompleted >= 3 ? p.data.causeOfDeath : "???");
+        nameText.SetText(p.data.patronName);
+
+        descriptionText.SetText("Description: " + (p.nightsCompleted >= 2 ? p.data.description : "???"));
+        causeOfDeathText.SetText("Cause of Death: " + (p.nightsCompleted >= 3 ? p.data.causeOfDeath : "???"));
     }
 }
